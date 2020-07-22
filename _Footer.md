@@ -1,1 +1,1 @@
-在线预览 [http://www.minquan.xyz:8080/dist/#/login](http://www.minquan.xyz:8080/dist/#/login)
+在线预览 [vue-app在线预览](http://182.92.97.65/)
